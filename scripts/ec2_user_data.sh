@@ -90,4 +90,4 @@ nginx -t
 systemctl enable nginx
 systemctl restart nginx
 
-echo "DFT EC2 setup completed successfully done."
+echo "DFT EC2 setup completed successfully."
